@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/66185cd1c9.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="about.css">
+    <title>AYUMI | ARTVENTORY</title>
+</head>
+<body data-owner="a">
+    <nav class="sidebar">
+        <ul>
+            <li onclick="hideSidebar()"><a href="#"><i class="fa-solid fa-xmark"></i></a></li>
+            <li><a href="home.html">Home</a></li>
+            <li onclick="hideSidebar()"><a href="#ayumi-about">About</a></li>
+            <li onclick="hideSidebar()"><a href="#ayumi-projects">Projects</a></li>
+            <li><a href="about-sandro.html">Sandro</a></li>
+        </ul>
+    </nav>
+    <nav>
+        <ul>
+            <li id="logo"><b>AYUMI</b></li>
+            <li class="hideOnMobile"><a href="home.html">Home</a></li>
+            <li class="hideOnMobile"><a href="#ayumi-about">About</a></li>
+            <li class="hideOnMobile"><a href="#ayumi-projects">Projects</a></li>
+            <li class="hideOnMobile"><a href="about-sandro.html">Sandro</a></li>
+            <li class="mobile-menu" onclick="showSidebar()"><a href="#"><i class="fa-solid fa-bars"></i></a></li>
+            <li>
+                <button id="modeBtn" onclick="toggleMode()">
+                    <i class="fa-solid fa-moon icon-moon"></i>
+                    <i class="fa-solid fa-sun icon-sun"></i>
+                </button>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <section id="ayumi-about" class="intro">
+            <div>
+                <h1>AYUMI</h1>
+                <p class="role">Graphic designer and illustrator</p>
+                <p>Hi, I'm Ayumi! I'm a creative person who loves expressing ideas through visual design. I enjoy creating graphics, experimenting with different styles, and turning simple ideas into designs that catch people's attention. For me, every design is a chance to be creative, tell a story, and bring imagination to life.</p>
+                <div class="tags"><span>Graphic Design</span><span>Illustration</span><span>Animation</span><span>Video</span></div>
+            </div>
+            <img src="pfp-ayumi.png" alt="AYUMI artwork">
+        </section>
+
+        <section id="ayumi-projects">
+            <h2>Projects</h2>
+            <p class="sub">Tap any work to view it full size.</p>
+            <div class="filters" id="filters"></div>
+            <div class="grid" id="grid"></div>
+        </section>
+    </main>
+    <footer>
+        <b>ARTVENTORY</b>
+        <div class="social">
+                    <a href="https://discord.com/users/946635300728369252" aria-label="Discord" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i></a>
+                    <a href="rumilityru@gmail.com" aria-label="Gmail"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://github.com/rumilityru" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+                    <a href="" aria-label="TikTok" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+        <button class="lb-close" id="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        <div id="lb-body"></div>
+        <div class="lb-title" id="lb-title"></div>
+        <div class="lb-nav">
+            <button id="lb-prev">Previous</button>
+            <button id="lb-next">Next</button>
+        </div>
+    </div>
+    <script src="nav.js"></script>
+    <script src="portfolio.js"></script>
+    <script src="scroll.js"></script>
+</body>
+</html>

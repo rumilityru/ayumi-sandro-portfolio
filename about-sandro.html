@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/66185cd1c9.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="about.css">
+    <title>SANDRO | ARTVENTORY</title>
+</head>
+<body data-owner="s">
+    <nav class="sidebar">
+        <ul>
+            <li onclick="hideSidebar()"><a href="#"><i class="fa-solid fa-xmark"></i></a></li>
+            <li><a href="home.html">Home</a></li>
+            <li onclick="hideSidebar()"><a href="#sandro-about">About</a></li>
+            <li onclick="hideSidebar()"><a href="#sandro-projects">Projects</a></li>
+            <li><a href="about-ayumi.html">Ayumi</a></li>
+        </ul>
+    </nav>
+    <nav>
+        <ul>
+            <li id="logo"><b>SANDRO</b></li>
+            <li class="hideOnMobile"><a href="home.html">Home</a></li>
+            <li class="hideOnMobile"><a href="#sandro-about">About</a></li>
+            <li class="hideOnMobile"><a href="#sandro-projects">Projects</a></li>
+            <li class="hideOnMobile"><a href="about-ayumi.html">Ayumi</a></li>
+            <li class="mobile-menu" onclick="showSidebar()"><a href="#"><i class="fa-solid fa-bars"></i></a></li>
+            <li>
+                <button id="modeBtn" onclick="toggleMode()">
+                    <i class="fa-solid fa-moon icon-moon"></i>
+                    <i class="fa-solid fa-sun icon-sun"></i>
+                </button>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <section id="sandro-about" class="intro">
+            <div>
+                <h1>SANDRO</h1>
+                <p class="role">Photographer and Illustrator</p>
+                <p>Hi, I am Sandro! A Multimedia self learner artist who is ready to commit my visuals and creative presentation and ideas through arts, music, drawing,and photography</p>
+                <div class="tags"><span>Photography</span><span>Video</span><span>Animation</span><span>Graphic Design</span></div>
+            </div>
+            <img src="pfp-sandro.jpeg" alt="SANDRO artwork">
+        </section>
+
+        <section id="sandro-projects">
+            <h2>Projects</h2>
+            <p class="sub">Tap any work to view it full size.</p>
+            <div class="filters" id="filters"></div>
+            <div class="grid" id="grid"></div>
+        </section>
+    </main>
+    <footer>
+        <b>ARTVENTORY</b>
+        <div class="social">
+                    <a href="https://discord.com/users/1570417661723148398" aria-label="Discord" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i></a>
+                    <a href="sandromiguel.delatonga2007@gmail.com" aria-label="Gmail"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://www.facebook.com/sandro.migs" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.tiktok.com/@sanduruuu?_r=1&_t=ZS-9BkodAJbpVm" aria-label="TikTok" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+        <button class="lb-close" id="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        <div id="lb-body"></div>
+        <div class="lb-title" id="lb-title"></div>
+        <div class="lb-nav">
+            <button id="lb-prev">Previous</button>
+            <button id="lb-next">Next</button>
+        </div>
+    </div>
+
+    <script src="nav.js"></script>
+    <script src="portfolio.js"></script>
+    <script src="scroll.js"></script>
+</body>
+</html>
